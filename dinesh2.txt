@@ -1,2 +1,6 @@
+<<<<<<< HEAD
 Directly added on github
   
+=======
+somw work in progress
+>>>>>>> dk
